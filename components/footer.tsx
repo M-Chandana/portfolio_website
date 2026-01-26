@@ -20,9 +20,10 @@ export function Footer() {
           <p className="text-center text-sm text-muted-foreground">
             © 2025 Muppidi Chandana. Built with passion and code.
           </p>
+
           <div className="flex gap-4">
             <Link
-              href="https://github.com"
+              href="https://github.com/M-Chandana"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground transition-colors hover:text-primary"
@@ -30,8 +31,9 @@ export function Footer() {
             >
               <Github className="h-5 w-5" />
             </Link>
+
             <Link
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/chandana-muppidi-b9aab5290/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground transition-colors hover:text-primary"
@@ -39,6 +41,7 @@ export function Footer() {
             >
               <Linkedin className="h-5 w-5" />
             </Link>
+
             <button
               onClick={handleEmailClick}
               className="text-muted-foreground transition-colors hover:text-primary"
